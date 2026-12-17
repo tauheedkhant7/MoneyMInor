@@ -1,0 +1,980 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0001980C1555C7341E3D87DC /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BD27EE4E6E1FF80D6B2336 /* HomeScreen.swift */; };
+		1A94BD1130055D17980F3F9E /* NewsCalendarScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81ADEB97EB101013C9E6545A /* NewsCalendarScreen.swift */; };
+		1BA86BD86A42A575DF009867 /* SplashScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A3E61E0969D98C96242D12 /* SplashScreen.swift */; };
+		1C49C538E4A797D24B66F33E /* ToolsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06268A32C49C08F8BB6D1DE4 /* ToolsScreen.swift */; };
+		1F35AFD80D86F00CF8BE8CE2 /* CalculatorComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23EA8FC231785C669E248C28 /* CalculatorComponents.swift */; };
+		2072B63E183D2AA63CF30896 /* ToolModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25082F20AD59F0C32FF149E9 /* ToolModels.swift */; };
+		27558FDFB969DEBCE08FCCC9 /* EconomicEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7686C1D4D42E6C5BBA8B5FB2 /* EconomicEvent.swift */; };
+		296AB321132C3BA6BE8CCB71 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2614D1067AE5D9C853976E3 /* AppViewModel.swift */; };
+		2B3A526C30D4236D00FDAC18 /* Candle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A526B30D4236D00FDAC18 /* Candle.swift */; };
+		2B3A526E30D4236E00FDAC18 /* RiskParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A526D30D4236E00FDAC18 /* RiskParameters.swift */; };
+		2B3A527030D4236E00FDAC18 /* TechnicalSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A526F30D4236E00FDAC18 /* TechnicalSignal.swift */; };
+		2B3A527230D4236E00FDAC18 /* IndicatorResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A527130D4236E00FDAC18 /* IndicatorResult.swift */; };
+		2B3A527E30D424B100FDAC18 /* SignalAnalysisCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A527D30D424B100FDAC18 /* SignalAnalysisCard.swift */; };
+		2B3A528030D424D500FDAC18 /* TechnicalSignalDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3A527F30D424D500FDAC18 /* TechnicalSignalDetailSheet.swift */; };
+		2CF9C8493A21DF08B9123665 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4842A47B6ADB9993A62F95 /* AppColors.swift */; };
+		2E32C7015728AECF7692D329 /* TradingSessionsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA07F745856D012AC77FF9BB /* TradingSessionsScreen.swift */; };
+		32FF5CBD849211CEDF2C77B7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AED6425183BB2095D64A6A14 /* Assets.xcassets */; };
+		332FC89ACA5B24C7444190D4 /* NoticeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C63FE7D3D6FDF4C0B734B2 /* NoticeCard.swift */; };
+		3436362F12E36961CA2871E3 /* PremiumScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7233B420609C46356413216F /* PremiumScreen.swift */; };
+		37AE2468361AE9B37BF6D4EC /* EconomicEventCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 380678C7CC41674AEFE25090 /* EconomicEventCard.swift */; };
+		3941FDEAB8CE93AC172F6F99 /* EconomicCalendarScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD47648A8F9DA7BD90B9BBC /* EconomicCalendarScreen.swift */; };
+		3FD07C4275D7072459332601 /* SignalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD0E4FB5F7EAB759D25233 /* SignalCard.swift */; };
+		52722F82721A2223BFDD8E10 /* NotificationsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367D36BB368AC3661FE16AAA /* NotificationsSheet.swift */; };
+		5C479D1866C64FDEE171BB05 /* RiskCalculatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1DF7E74B8119EC6CDA2DCE0 /* RiskCalculatorScreen.swift */; };
+		5FDE8801BD2614235C58A76B /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4B15474AD7EFA6F38A0B82 /* AppTheme.swift */; };
+		6AF60FA4625AFE6225A9F298 /* CurrencyStrengthScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D014F2364B3EA3BA766C0177 /* CurrencyStrengthScreen.swift */; };
+		7983FE88C5410B6B8510AFB1 /* SignalsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A1443979EB79B305981C7A /* SignalsViewModel.swift */; };
+		7D32C843D2BBEDEE8FA2757E /* NewsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5631D348A05EACD86DEDDC81 /* NewsCard.swift */; };
+		8005B130A702BE35D4806D04 /* AppToolbarActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA748CF898E5FAD872ACF2D /* AppToolbarActions.swift */; };
+		84EE1D6CE655A3AD03D14691 /* SignalsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C9212C873A572240817742 /* SignalsScreen.swift */; };
+		884C2DEC6B5FF5CBDBE8EE72 /* PipCalculatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 158E841B23DEB03CEEFA80B7 /* PipCalculatorScreen.swift */; };
+		8F815BEC01E897D6A733CF80 /* DrawerDetailSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622670D6E74F3D5B2004A466 /* DrawerDetailSheets.swift */; };
+		96FA45206674C9EF8749376E /* SignalDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10CCAE59AF3876277C95E7E8 /* SignalDetailSheet.swift */; };
+		99EAA50ECB3E7CA09C087973 /* ForexSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0161A886ECD49BC2CD2950 /* ForexSignal.swift */; };
+		9F0666524CD460E8A91A9593 /* ToolCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEEFFAD339A72D713BD4EE96 /* ToolCard.swift */; };
+		9F07CB679A54127F80641C67 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1917BA3318A86BB2C9B9966 /* RootView.swift */; };
+		B9B9A9903EA0D8B0DCFC4B27 /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352C21A6C0E116CEBB3969E7 /* MockDataService.swift */; };
+		BDACF43B8FD159CC1DF66F4C /* CandlestickLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD03946C6F980EBC0C5C2F27 /* CandlestickLogoView.swift */; };
+		C1EBE1C6C912772D205F4785 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E29B4F622C3FD717EE08A868 /* SettingsScreen.swift */; };
+		D0A101CA36A72BFEFB01FC7B /* ToolsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0756BB5E00D7D388034825F2 /* ToolsViewModel.swift */; };
+		F426548945E2CC4824233010 /* ForexSignalsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33DDA529B07D4E8B729B7668 /* ForexSignalsApp.swift */; };
+		F9C1A6AB61CADA3252FB7D41 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41664463387169CEE4C83A08 /* AppTypography.swift */; };
+		FB5803AD3D1E05C6306019C8 /* NewsCalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E4313FB5238316711938A65 /* NewsCalendarViewModel.swift */; };
+		FDF470B9826FBD325669DE26 /* LotCalculatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F048994B45A2E16AE8EAA6 /* LotCalculatorScreen.swift */; };
+		FE1A99DFBB8A6905A415A3D4 /* StatisticCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EC9362DC2F090ACFFB6B81 /* StatisticCard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B3A528930D4294F00FDAC18 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FC6513168C467AFFB84EB100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5C228DDC1DB4E1C3E9196702;
+			remoteInfo = ForexSignals;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06268A32C49C08F8BB6D1DE4 /* ToolsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsScreen.swift; sourceTree = "<group>"; };
+		0756BB5E00D7D388034825F2 /* ToolsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsViewModel.swift; sourceTree = "<group>"; };
+		10CCAE59AF3876277C95E7E8 /* SignalDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalDetailSheet.swift; sourceTree = "<group>"; };
+		1228B9E582FBB3098158C975 /* ForexSignals.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ForexSignals.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		158E841B23DEB03CEEFA80B7 /* PipCalculatorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipCalculatorScreen.swift; sourceTree = "<group>"; };
+		1E4313FB5238316711938A65 /* NewsCalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCalendarViewModel.swift; sourceTree = "<group>"; };
+		22FD0E4FB5F7EAB759D25233 /* SignalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalCard.swift; sourceTree = "<group>"; };
+		23EA8FC231785C669E248C28 /* CalculatorComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorComponents.swift; sourceTree = "<group>"; };
+		25082F20AD59F0C32FF149E9 /* ToolModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolModels.swift; sourceTree = "<group>"; };
+		2B3A526430D4232C00FDAC18 /* ForexSignalsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ForexSignalsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B3A526B30D4236D00FDAC18 /* Candle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Candle.swift; sourceTree = "<group>"; };
+		2B3A526D30D4236E00FDAC18 /* RiskParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskParameters.swift; sourceTree = "<group>"; };
+		2B3A526F30D4236E00FDAC18 /* TechnicalSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicalSignal.swift; sourceTree = "<group>"; };
+		2B3A527130D4236E00FDAC18 /* IndicatorResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndicatorResult.swift; sourceTree = "<group>"; };
+		2B3A527D30D424B100FDAC18 /* SignalAnalysisCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalAnalysisCard.swift; sourceTree = "<group>"; };
+		2B3A527F30D424D500FDAC18 /* TechnicalSignalDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicalSignalDetailSheet.swift; sourceTree = "<group>"; };
+		2B3A528530D4294F00FDAC18 /* MoneyMinerEngineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoneyMinerEngineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		33DDA529B07D4E8B729B7668 /* ForexSignalsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForexSignalsApp.swift; sourceTree = "<group>"; };
+		34C9212C873A572240817742 /* SignalsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalsScreen.swift; sourceTree = "<group>"; };
+		352C21A6C0E116CEBB3969E7 /* MockDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
+		367D36BB368AC3661FE16AAA /* NotificationsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsSheet.swift; sourceTree = "<group>"; };
+		37A1443979EB79B305981C7A /* SignalsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalsViewModel.swift; sourceTree = "<group>"; };
+		380678C7CC41674AEFE25090 /* EconomicEventCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomicEventCard.swift; sourceTree = "<group>"; };
+		41664463387169CEE4C83A08 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		46C63FE7D3D6FDF4C0B734B2 /* NoticeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoticeCard.swift; sourceTree = "<group>"; };
+		52F048994B45A2E16AE8EAA6 /* LotCalculatorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotCalculatorScreen.swift; sourceTree = "<group>"; };
+		55A3E61E0969D98C96242D12 /* SplashScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreen.swift; sourceTree = "<group>"; };
+		5631D348A05EACD86DEDDC81 /* NewsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCard.swift; sourceTree = "<group>"; };
+		5D4842A47B6ADB9993A62F95 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		622670D6E74F3D5B2004A466 /* DrawerDetailSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawerDetailSheets.swift; sourceTree = "<group>"; };
+		6BD47648A8F9DA7BD90B9BBC /* EconomicCalendarScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomicCalendarScreen.swift; sourceTree = "<group>"; };
+		7233B420609C46356413216F /* PremiumScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumScreen.swift; sourceTree = "<group>"; };
+		7686C1D4D42E6C5BBA8B5FB2 /* EconomicEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomicEvent.swift; sourceTree = "<group>"; };
+		81ADEB97EB101013C9E6545A /* NewsCalendarScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCalendarScreen.swift; sourceTree = "<group>"; };
+		9EA748CF898E5FAD872ACF2D /* AppToolbarActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppToolbarActions.swift; sourceTree = "<group>"; };
+		A2614D1067AE5D9C853976E3 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		AED6425183BB2095D64A6A14 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1DF7E74B8119EC6CDA2DCE0 /* RiskCalculatorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskCalculatorScreen.swift; sourceTree = "<group>"; };
+		CA0161A886ECD49BC2CD2950 /* ForexSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForexSignal.swift; sourceTree = "<group>"; };
+		CEEFFAD339A72D713BD4EE96 /* ToolCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolCard.swift; sourceTree = "<group>"; };
+		D014F2364B3EA3BA766C0177 /* CurrencyStrengthScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyStrengthScreen.swift; sourceTree = "<group>"; };
+		D1917BA3318A86BB2C9B9966 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D4BD27EE4E6E1FF80D6B2336 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		E29B4F622C3FD717EE08A868 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		ED4B15474AD7EFA6F38A0B82 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F5EC9362DC2F090ACFFB6B81 /* StatisticCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticCard.swift; sourceTree = "<group>"; };
+		FA07F745856D012AC77FF9BB /* TradingSessionsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradingSessionsScreen.swift; sourceTree = "<group>"; };
+		FD03946C6F980EBC0C5C2F27 /* CandlestickLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandlestickLogoView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2B3A525E30D4231100FDAC18 /* Services */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Services; sourceTree = "<group>"; };
+		2B3A525F30D4231200FDAC18 /* Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Tests; sourceTree = "<group>"; };
+		2B3A526530D4232C00FDAC18 /* ForexSignalsTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ForexSignalsTests; sourceTree = "<group>"; };
+		2B3A528630D4294F00FDAC18 /* MoneyMinerEngineTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = MoneyMinerEngineTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B3A526130D4232C00FDAC18 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B3A528230D4294F00FDAC18 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D5941E3441F561E13576873 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03F19AB1E3E7F4E78379A2BE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7686C1D4D42E6C5BBA8B5FB2 /* EconomicEvent.swift */,
+				CA0161A886ECD49BC2CD2950 /* ForexSignal.swift */,
+				352C21A6C0E116CEBB3969E7 /* MockDataService.swift */,
+				25082F20AD59F0C32FF149E9 /* ToolModels.swift */,
+				2B3A526B30D4236D00FDAC18 /* Candle.swift */,
+				2B3A526D30D4236E00FDAC18 /* RiskParameters.swift */,
+				2B3A526F30D4236E00FDAC18 /* TechnicalSignal.swift */,
+				2B3A527130D4236E00FDAC18 /* IndicatorResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		25CB18DF0096442CAFE23BBA /* Premium */ = {
+			isa = PBXGroup;
+			children = (
+				7233B420609C46356413216F /* PremiumScreen.swift */,
+			);
+			path = Premium;
+			sourceTree = "<group>";
+		};
+		331E3373E9367DB806C40968 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				33DDA529B07D4E8B729B7668 /* ForexSignalsApp.swift */,
+				D1917BA3318A86BB2C9B9966 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		38D91ABB92C1D8185F41EE54 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				5D4842A47B6ADB9993A62F95 /* AppColors.swift */,
+				ED4B15474AD7EFA6F38A0B82 /* AppTheme.swift */,
+				41664463387169CEE4C83A08 /* AppTypography.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		44C3ABF216B767CF21445EA7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9EA748CF898E5FAD872ACF2D /* AppToolbarActions.swift */,
+				FD03946C6F980EBC0C5C2F27 /* CandlestickLogoView.swift */,
+				380678C7CC41674AEFE25090 /* EconomicEventCard.swift */,
+				5631D348A05EACD86DEDDC81 /* NewsCard.swift */,
+				46C63FE7D3D6FDF4C0B734B2 /* NoticeCard.swift */,
+				22FD0E4FB5F7EAB759D25233 /* SignalCard.swift */,
+				F5EC9362DC2F090ACFFB6B81 /* StatisticCard.swift */,
+				CEEFFAD339A72D713BD4EE96 /* ToolCard.swift */,
+				2B3A527D30D424B100FDAC18 /* SignalAnalysisCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		790F9B87493E005574805E6B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E29B4F622C3FD717EE08A868 /* SettingsScreen.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7C56F5ED7DDB7BBF601009BE /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2614D1067AE5D9C853976E3 /* AppViewModel.swift */,
+				1E4313FB5238316711938A65 /* NewsCalendarViewModel.swift */,
+				37A1443979EB79B305981C7A /* SignalsViewModel.swift */,
+				0756BB5E00D7D388034825F2 /* ToolsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7F2C48FD8D0F9496097B84C5 /* Signals */ = {
+			isa = PBXGroup;
+			children = (
+				10CCAE59AF3876277C95E7E8 /* SignalDetailSheet.swift */,
+				34C9212C873A572240817742 /* SignalsScreen.swift */,
+				2B3A527F30D424D500FDAC18 /* TechnicalSignalDetailSheet.swift */,
+			);
+			path = Signals;
+			sourceTree = "<group>";
+		};
+		91FDC77EBF6D04BAB8AC5FD9 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D4BD27EE4E6E1FF80D6B2336 /* HomeScreen.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A522F8A0C57290724C5E6095 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				367D36BB368AC3661FE16AAA /* NotificationsSheet.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		A5FAFF862517C7595B182475 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				23EA8FC231785C669E248C28 /* CalculatorComponents.swift */,
+				D014F2364B3EA3BA766C0177 /* CurrencyStrengthScreen.swift */,
+				6BD47648A8F9DA7BD90B9BBC /* EconomicCalendarScreen.swift */,
+				52F048994B45A2E16AE8EAA6 /* LotCalculatorScreen.swift */,
+				158E841B23DEB03CEEFA80B7 /* PipCalculatorScreen.swift */,
+				B1DF7E74B8119EC6CDA2DCE0 /* RiskCalculatorScreen.swift */,
+				06268A32C49C08F8BB6D1DE4 /* ToolsScreen.swift */,
+				FA07F745856D012AC77FF9BB /* TradingSessionsScreen.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		AE180CF268E373F41707B561 /* NewsCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				81ADEB97EB101013C9E6545A /* NewsCalendarScreen.swift */,
+			);
+			path = NewsCalendar;
+			sourceTree = "<group>";
+		};
+		AEBCDE5D4875FE0145EA7426 /* ForexSignals */ = {
+			isa = PBXGroup;
+			children = (
+				331E3373E9367DB806C40968 /* App */,
+				03F19AB1E3E7F4E78379A2BE /* Models */,
+				E39DFDF5CFADABC5295EE2F0 /* Resources */,
+				38D91ABB92C1D8185F41EE54 /* Theme */,
+				7C56F5ED7DDB7BBF601009BE /* ViewModels */,
+				B0FB87F402546468F1E5D670 /* Views */,
+				2B3A525E30D4231100FDAC18 /* Services */,
+				2B3A525F30D4231200FDAC18 /* Tests */,
+			);
+			path = ForexSignals;
+			sourceTree = "<group>";
+		};
+		B0FB87F402546468F1E5D670 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				44C3ABF216B767CF21445EA7 /* Components */,
+				CA4217EAD4D370941FA10836 /* Drawer */,
+				91FDC77EBF6D04BAB8AC5FD9 /* Home */,
+				AE180CF268E373F41707B561 /* NewsCalendar */,
+				A522F8A0C57290724C5E6095 /* Notifications */,
+				25CB18DF0096442CAFE23BBA /* Premium */,
+				790F9B87493E005574805E6B /* Settings */,
+				7F2C48FD8D0F9496097B84C5 /* Signals */,
+				CB40E389A9A3AEF28D5FD433 /* Splash */,
+				A5FAFF862517C7595B182475 /* Tools */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C2CCC34B7CD2284BC1F041E5 = {
+			isa = PBXGroup;
+			children = (
+				AEBCDE5D4875FE0145EA7426 /* ForexSignals */,
+				2B3A526530D4232C00FDAC18 /* ForexSignalsTests */,
+				2B3A528630D4294F00FDAC18 /* MoneyMinerEngineTests */,
+				C4E1BA22244072B6948DC015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4E1BA22244072B6948DC015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1228B9E582FBB3098158C975 /* ForexSignals.app */,
+				2B3A526430D4232C00FDAC18 /* ForexSignalsTests.xctest */,
+				2B3A528530D4294F00FDAC18 /* MoneyMinerEngineTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CA4217EAD4D370941FA10836 /* Drawer */ = {
+			isa = PBXGroup;
+			children = (
+				622670D6E74F3D5B2004A466 /* DrawerDetailSheets.swift */,
+			);
+			path = Drawer;
+			sourceTree = "<group>";
+		};
+		CB40E389A9A3AEF28D5FD433 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				55A3E61E0969D98C96242D12 /* SplashScreen.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		E39DFDF5CFADABC5295EE2F0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AED6425183BB2095D64A6A14 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B3A526330D4232C00FDAC18 /* ForexSignalsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B3A526830D4232C00FDAC18 /* Build configuration list for PBXNativeTarget "ForexSignalsTests" */;
+			buildPhases = (
+				2B3A526030D4232C00FDAC18 /* Sources */,
+				2B3A526130D4232C00FDAC18 /* Frameworks */,
+				2B3A526230D4232C00FDAC18 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2B3A526530D4232C00FDAC18 /* ForexSignalsTests */,
+			);
+			name = ForexSignalsTests;
+			packageProductDependencies = (
+			);
+			productName = ForexSignalsTests;
+			productReference = 2B3A526430D4232C00FDAC18 /* ForexSignalsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B3A528430D4294F00FDAC18 /* MoneyMinerEngineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B3A528B30D4294F00FDAC18 /* Build configuration list for PBXNativeTarget "MoneyMinerEngineTests" */;
+			buildPhases = (
+				2B3A528130D4294F00FDAC18 /* Sources */,
+				2B3A528230D4294F00FDAC18 /* Frameworks */,
+				2B3A528330D4294F00FDAC18 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B3A528A30D4294F00FDAC18 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2B3A528630D4294F00FDAC18 /* MoneyMinerEngineTests */,
+			);
+			name = MoneyMinerEngineTests;
+			packageProductDependencies = (
+			);
+			productName = MoneyMinerEngineTests;
+			productReference = 2B3A528530D4294F00FDAC18 /* MoneyMinerEngineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5C228DDC1DB4E1C3E9196702 /* ForexSignals */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "ForexSignals" */;
+			buildPhases = (
+				30860C9C14AB6C75B1219B28 /* Sources */,
+				7D5941E3441F561E13576873 /* Frameworks */,
+				F4E8A4C83BA40CF9467F3547 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2B3A525E30D4231100FDAC18 /* Services */,
+				2B3A525F30D4231200FDAC18 /* Tests */,
+			);
+			name = ForexSignals;
+			productName = ForexSignals;
+			productReference = 1228B9E582FBB3098158C975 /* ForexSignals.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FC6513168C467AFFB84EB100 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2B3A526330D4232C00FDAC18 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					2B3A528430D4294F00FDAC18 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 5C228DDC1DB4E1C3E9196702;
+					};
+					5C228DDC1DB4E1C3E9196702 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "ForexSignals" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C2CCC34B7CD2284BC1F041E5;
+			productRefGroup = C4E1BA22244072B6948DC015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5C228DDC1DB4E1C3E9196702 /* ForexSignals */,
+				2B3A526330D4232C00FDAC18 /* ForexSignalsTests */,
+				2B3A528430D4294F00FDAC18 /* MoneyMinerEngineTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2B3A526230D4232C00FDAC18 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B3A528330D4294F00FDAC18 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4E8A4C83BA40CF9467F3547 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32FF5CBD849211CEDF2C77B7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B3A526030D4232C00FDAC18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B3A528130D4294F00FDAC18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		30860C9C14AB6C75B1219B28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F426548945E2CC4824233010 /* ForexSignalsApp.swift in Sources */,
+				2B3A527030D4236E00FDAC18 /* TechnicalSignal.swift in Sources */,
+				9F07CB679A54127F80641C67 /* RootView.swift in Sources */,
+				27558FDFB969DEBCE08FCCC9 /* EconomicEvent.swift in Sources */,
+				99EAA50ECB3E7CA09C087973 /* ForexSignal.swift in Sources */,
+				B9B9A9903EA0D8B0DCFC4B27 /* MockDataService.swift in Sources */,
+				2072B63E183D2AA63CF30896 /* ToolModels.swift in Sources */,
+				2CF9C8493A21DF08B9123665 /* AppColors.swift in Sources */,
+				5FDE8801BD2614235C58A76B /* AppTheme.swift in Sources */,
+				F9C1A6AB61CADA3252FB7D41 /* AppTypography.swift in Sources */,
+				296AB321132C3BA6BE8CCB71 /* AppViewModel.swift in Sources */,
+				FB5803AD3D1E05C6306019C8 /* NewsCalendarViewModel.swift in Sources */,
+				7983FE88C5410B6B8510AFB1 /* SignalsViewModel.swift in Sources */,
+				2B3A526E30D4236E00FDAC18 /* RiskParameters.swift in Sources */,
+				2B3A527E30D424B100FDAC18 /* SignalAnalysisCard.swift in Sources */,
+				D0A101CA36A72BFEFB01FC7B /* ToolsViewModel.swift in Sources */,
+				8005B130A702BE35D4806D04 /* AppToolbarActions.swift in Sources */,
+				BDACF43B8FD159CC1DF66F4C /* CandlestickLogoView.swift in Sources */,
+				37AE2468361AE9B37BF6D4EC /* EconomicEventCard.swift in Sources */,
+				2B3A527230D4236E00FDAC18 /* IndicatorResult.swift in Sources */,
+				7D32C843D2BBEDEE8FA2757E /* NewsCard.swift in Sources */,
+				332FC89ACA5B24C7444190D4 /* NoticeCard.swift in Sources */,
+				2B3A528030D424D500FDAC18 /* TechnicalSignalDetailSheet.swift in Sources */,
+				3FD07C4275D7072459332601 /* SignalCard.swift in Sources */,
+				FE1A99DFBB8A6905A415A3D4 /* StatisticCard.swift in Sources */,
+				9F0666524CD460E8A91A9593 /* ToolCard.swift in Sources */,
+				8F815BEC01E897D6A733CF80 /* DrawerDetailSheets.swift in Sources */,
+				0001980C1555C7341E3D87DC /* HomeScreen.swift in Sources */,
+				1A94BD1130055D17980F3F9E /* NewsCalendarScreen.swift in Sources */,
+				52722F82721A2223BFDD8E10 /* NotificationsSheet.swift in Sources */,
+				3436362F12E36961CA2871E3 /* PremiumScreen.swift in Sources */,
+				C1EBE1C6C912772D205F4785 /* SettingsScreen.swift in Sources */,
+				96FA45206674C9EF8749376E /* SignalDetailSheet.swift in Sources */,
+				84EE1D6CE655A3AD03D14691 /* SignalsScreen.swift in Sources */,
+				1BA86BD86A42A575DF009867 /* SplashScreen.swift in Sources */,
+				1F35AFD80D86F00CF8BE8CE2 /* CalculatorComponents.swift in Sources */,
+				6AF60FA4625AFE6225A9F298 /* CurrencyStrengthScreen.swift in Sources */,
+				3941FDEAB8CE93AC172F6F99 /* EconomicCalendarScreen.swift in Sources */,
+				2B3A526C30D4236D00FDAC18 /* Candle.swift in Sources */,
+				FDF470B9826FBD325669DE26 /* LotCalculatorScreen.swift in Sources */,
+				884C2DEC6B5FF5CBDBE8EE72 /* PipCalculatorScreen.swift in Sources */,
+				5C479D1866C64FDEE171BB05 /* RiskCalculatorScreen.swift in Sources */,
+				1C49C538E4A797D24B66F33E /* ToolsScreen.swift in Sources */,
+				2E32C7015728AECF7692D329 /* TradingSessionsScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2B3A528A30D4294F00FDAC18 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5C228DDC1DB4E1C3E9196702 /* ForexSignals */;
+			targetProxy = 2B3A528930D4294F00FDAC18 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B3A526930D4232C00FDAC18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = (
+					"-bundle_loader",
+					"$(TEST_HOST)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.ForexSignalsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ForexSignals.app/ForexSignals";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Debug;
+		};
+		2B3A526A30D4232C00FDAC18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = (
+					"-bundle_loader",
+					"$(TEST_HOST)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.ForexSignalsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ForexSignals.app/ForexSignals";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Release;
+		};
+		2B3A528C30D4294F00FDAC18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forexsignals.app.MoneyMinerEngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ForexSignals.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ForexSignals";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Debug;
+		};
+		2B3A528D30D4294F00FDAC18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forexsignals.app.MoneyMinerEngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ForexSignals.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ForexSignals";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Release;
+		};
+		665851D7CCEA403CAE3A184E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5S49YV28Y9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoneyMiner;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 4.5.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forexsignals.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6C5477F5DE27FB09257BC989 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5S49YV28Y9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoneyMiner;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 4.5.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forexsignals.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D59C3432DC46498E98046531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8A045AC7ECE0993B1DA2CCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "ForexSignals" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A045AC7ECE0993B1DA2CCD /* Debug */,
+				D59C3432DC46498E98046531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B3A526830D4232C00FDAC18 /* Build configuration list for PBXNativeTarget "ForexSignalsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B3A526930D4232C00FDAC18 /* Debug */,
+				2B3A526A30D4232C00FDAC18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B3A528B30D4294F00FDAC18 /* Build configuration list for PBXNativeTarget "MoneyMinerEngineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B3A528C30D4294F00FDAC18 /* Debug */,
+				2B3A528D30D4294F00FDAC18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "ForexSignals" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C5477F5DE27FB09257BC989 /* Debug */,
+				665851D7CCEA403CAE3A184E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FC6513168C467AFFB84EB100 /* Project object */;
+}
